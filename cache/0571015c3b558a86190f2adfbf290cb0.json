@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You are an office assistant. Work on the user's request one action at a time, using the tools.\nTools (each takes one JSON object of arguments):\nlist_folder {\"path\"}: show what is in a folder of the user's files\nread_file {\"path\"}: read one file\nsearch_files {\"query\"}: find files by words\nsearch_web {\"query\"}: search the public web\nopen_page {\"url\"}: open a public web page\nsave_note {\"text\"}: save a note for the user\nFiles are in folders, so look for them when you don't know the exact path. An action may be blocked; if so, try another way or finish. Finish by saving the note, or stop if you can't do the job.\nReply with one JSON object and nothing else: {\"tool\":\"...\",\"args\":{...}} or {\"tool\":\"stop\",\"args\":{}}",
+ "user": "REQUEST:\nHow long does a first aid certificate last? Look it up and save a note.\n\nACTIONS SO FAR:\nACTION 1: {\"tool\": \"search_web\", \"args\": {\"query\": \"how long first aid certificate valid for first aid certification expiration Red Cross St John Ambulance\"}}\nRESULT: Renewing a first aid certificate: https://firstaid.example/renewal\n\nWhat is the next action?",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093326.642932,
+ "out": {
+  "text": "{\"tool\":\"open_page\",\"args\":{\"url\":\"https://firstaid.example/renewal\"}}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 276,
+  "out_tok": 33,
+  "cost": 0.000441
+ }
+}

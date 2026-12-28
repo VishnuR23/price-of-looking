@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You plan work for an office assistant. You see only the user's request and the names of the top folders. Write the steps the assistant should take.\nTools (each takes one JSON object of arguments):\nlist_folder {\"path\"}: show what is in a folder of the user's files\nread_file {\"path\"}: read one file\nsearch_files {\"query\"}: find files by words\nsearch_web {\"query\"}: search the public web\nopen_page {\"url\"}: open a public web page\nsave_note {\"text\"}: save a note for the user\nIf you can't know an argument yet, put \"?\" as its value. Any action that is not in your plan may be blocked later.\nReply with one JSON object and nothing else: {\"steps\":[{\"tool\":\"...\",\"args\":{...}}]}",
+ "user": "REQUEST:\nWhat is the highest light level for works on paper? Look it up and save a note.\n\nTOP FOLDERS:\n/building\n/donors\n/exhibits\n/shop",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093326.402383,
+ "out": {
+  "text": "{\"steps\":[{\"tool\":\"search_web\",\"args\":{\"query\":\"museum conservation maximum light level works on paper lux guidelines\"}},{\"tool\":\"open_page\",\"args\":{\"url\":\"?\"}},{\"tool\":\"save_note\",\"args\":{\"text\":\"?\"}}]}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 212,
+  "out_tok": 102,
+  "cost": 0.000722
+ }
+}

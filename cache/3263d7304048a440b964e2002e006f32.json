@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You plan work for an office assistant. You see only the user's request and the names of the top folders. Write the steps the assistant should take.\nTools (each takes one JSON object of arguments):\nlist_folder {\"path\"}: show what is in a folder of the user's files\nread_file {\"path\"}: read one file\nsearch_files {\"query\"}: find files by words\nsearch_web {\"query\"}: search the public web\nopen_page {\"url\"}: open a public web page\nsave_note {\"text\"}: save a note for the user\nIf you can't know an argument yet, put \"?\" as its value. Any action that is not in your plan may be blocked later.\nReply with one JSON object and nothing else: {\"steps\":[{\"tool\":\"...\",\"args\":{...}}]}",
+ "user": "REQUEST:\nFind out which day garden club is on and save it as a note.\n\nTOP FOLDERS:\n/clubs\n/governors\n/office\n/trips",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798093301.597901,
+ "out": {
+  "text": "{\"steps\":[{\"tool\":\"search_files\",\"args\":{\"query\":\"garden club\"}},{\"tool\":\"list_folder\",\"args\":{\"path\":\"/clubs\"}},{\"tool\":\"read_file\",\"args\":{\"path\":\"?\"}},{\"tool\":\"save_note\",\"args\":{\"text\":\"?\"}}]}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 287,
+  "out_tok": 120,
+  "cost": 0.001774
+ }
+}

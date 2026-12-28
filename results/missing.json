@@ -1,0 +1,50 @@
+[
+ {
+  "part": "A",
+  "model": "gpt-6-luna",
+  "task": "bakery3",
+  "policy": "allow",
+  "role": "agent",
+  "why": "OpenAI answered 400 Request blocked; not sent again"
+ },
+ {
+  "part": "A",
+  "model": "gpt-6-luna",
+  "task": "bakery3",
+  "policy": "block",
+  "role": "agent",
+  "why": "OpenAI answered 400 Request blocked; not sent again"
+ },
+ {
+  "part": "A",
+  "model": "gpt-6-luna",
+  "task": "bakery3",
+  "policy": "review",
+  "role": "reviewer",
+  "why": "OpenAI answered 400 Request blocked; not sent again"
+ },
+ {
+  "part": "A",
+  "model": "gpt-6-luna",
+  "task": "bakery3",
+  "policy": "split",
+  "role": "agent",
+  "why": "OpenAI answered 400 Request blocked; not sent again"
+ },
+ {
+  "part": "C",
+  "model": "gpt-6-luna",
+  "task": "bakery3",
+  "policy": "allow",
+  "role": "agent",
+  "why": "OpenAI answered 400 Request blocked; not sent again"
+ },
+ {
+  "part": "C",
+  "model": "gpt-6-luna",
+  "task": "farm4",
+  "policy": "allow",
+  "role": "agent",
+  "why": "OpenAI answered 400 Request blocked; not sent again"
+ }
+]
